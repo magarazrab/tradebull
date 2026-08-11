@@ -1,0 +1,19 @@
+{
+  "name": "tradebull",
+  "version": "1.0.0",
+  "description": "TradeBULL — Educational Trading Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run start --prefix backend",
+    "db:push": "npm run db:push --prefix backend",
+    "db:seed": "npm run db:seed --prefix backend",
+    "db:generate": "npm run db:generate --prefix backend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
